@@ -8,11 +8,16 @@ elasticsearch docker requires lots of memory.  A workaround can be found at thei
 sudo docker run -e ES_JAVA_OPTS="-Xms1g -Xmx1g" elasticsearch:5.0.0-alpha2 -d
 
 sudo apt-get install python
+
 sudo apt install python-pip
 pip install csv2es
+
 csv2es --delete-index --index-name addresses --host http://0.0.0.0:9200/ --doc-type address --import-file data/unix.txt --tab
+
 sudo apt install npm
+
 npm install
 
 Right now this fails because of issue #28
+
 https://github.com/codeforsanjose/smelly-cat/issues/28
