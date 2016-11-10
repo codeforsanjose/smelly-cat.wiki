@@ -18,6 +18,10 @@ sudo apt install npm
 
 npm install
 
-Right now this fails because of issue #28
+then Magic!
 
-https://github.com/codeforsanjose/smelly-cat/issues/28
+And it appears!
+also to make it run permanently I installed forever
+http://stackoverflow.com/questions/12701259/how-to-make-a-node-js-application-run-permanently
+npm install forevever
+forever server.js
